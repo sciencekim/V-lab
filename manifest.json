@@ -1,6 +1,6 @@
 {
-  "name": "가상 실험실",
-  "short_name": "가상 실험실",
+  "name": "V-Lab",
+  "short_name": "V-Lab",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F3FAF7",
